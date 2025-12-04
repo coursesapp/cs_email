@@ -1,0 +1,13 @@
+E:\website_season_three\email\cs\bin\Debug\netcoreapp3.1\EmailService.exe
+E:\website_season_three\email\cs\bin\Debug\netcoreapp3.1\EmailService.deps.json
+E:\website_season_three\email\cs\bin\Debug\netcoreapp3.1\EmailService.runtimeconfig.json
+E:\website_season_three\email\cs\bin\Debug\netcoreapp3.1\EmailService.runtimeconfig.dev.json
+E:\website_season_three\email\cs\bin\Debug\netcoreapp3.1\EmailService.dll
+E:\website_season_three\email\cs\bin\Debug\netcoreapp3.1\EmailService.pdb
+E:\website_season_three\email\cs\obj\Debug\netcoreapp3.1\EmailService.csprojAssemblyReference.cache
+E:\website_season_three\email\cs\obj\Debug\netcoreapp3.1\EmailService.AssemblyInfoInputs.cache
+E:\website_season_three\email\cs\obj\Debug\netcoreapp3.1\EmailService.AssemblyInfo.cs
+E:\website_season_three\email\cs\obj\Debug\netcoreapp3.1\EmailService.csproj.CoreCompileInputs.cache
+E:\website_season_three\email\cs\obj\Debug\netcoreapp3.1\EmailService.dll
+E:\website_season_three\email\cs\obj\Debug\netcoreapp3.1\EmailService.pdb
+E:\website_season_three\email\cs\obj\Debug\netcoreapp3.1\EmailService.genruntimeconfig.cache
